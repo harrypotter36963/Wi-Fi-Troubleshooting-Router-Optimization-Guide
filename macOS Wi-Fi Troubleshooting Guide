@@ -1,0 +1,51 @@
+macOS Wi-Fi Troubleshooting Guide
+
+Use this guide when your Wi-Fi is slow specifically on a Mac, or to gather the network information you need to log into your router.
+
+1. Run a Responsiveness & Speed Test
+
+macOS includes a built-in network quality tool in Terminal that measures upload/download throughput and responsiveness (bufferbloat) under load.
+
+Open Terminal (Cmd + Space, type Terminal, press Enter).
+
+Run:
+
+networkQuality -v
+
+Look at the Uplink/Downlink capacity and Responsiveness (RPM). Low RPM or high idle latency indicates congestion or bufferbloat.
+
+2. Scan Signal & Interference with Wireless Diagnostics
+
+Hold down the Option (⌥) key on your keyboard.
+
+Click the Wi-Fi icon in the top menu bar.
+
+Select Open Wireless Diagnostics...
+
+To inspect live signal strength, noise, and your current channel:
+
+Ignore the initial wizard window.
+
+From the top menu bar, click Window > Scan (to see nearby networks and crowded channels) or Window > Performance.
+
+3. Find Your Router Gateway IP
+
+You need your router's IP address to access its admin panel.
+
+Method A: System Settings (GUI)
+
+Go to System Settings > Network > Wi-Fi.
+
+Click Details... next to your connected network.
+
+Select TCP/IP in the left sidebar.
+
+Copy the IP address listed next to Router (commonly 192.168.0.1 or 192.168.1.1).
+
+Method B: Terminal
+
+Run:
+
+route -n get default | grep gateway
+
+Once you have the IP address, continue to router-optimization.md.
