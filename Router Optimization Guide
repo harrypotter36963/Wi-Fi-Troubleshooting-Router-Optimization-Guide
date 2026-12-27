@@ -1,0 +1,65 @@
+Router Administration & Optimization Guide
+
+Use this guide after finding your router's gateway IP from mac-guide.md or windows-guide.md.
+
+1. Log Into the Router Admin Panel
+
+Open a web browser (Safari, Chrome, Edge, etc.).
+
+Type http://<router-ip> into the address bar (for example, http://192.168.1.1) and press Enter.
+
+Note: Some routers also use a local URL printed on the sticker, such as http://tplinkwifi.net or http://router.asus.com.
+
+Sign in using the admin username and password printed on the sticker underneath/behind the router, or your custom admin password.
+
+ISP-Locked Routers: If the admin page is blocked or unreachable (common on some fiber ONT/router combos), use your ISP's companion mobile app to change your Wi-Fi password, manage devices, or adjust channels.
+
+2. Remove Unauthorized Devices (Properly)
+
+Open Connected Devices, Client List, or DHCP Clients in your router dashboard.
+
+Review the list for unknown phones, laptops, TVs, or IoT devices.
+
+Recommended Fix: Change your Wi-Fi password and disable WPS (if enabled).
+
+Why not just block MAC addresses? Modern phones and laptops use Private / Randomized Wi-Fi MAC addresses, which makes simple MAC filtering easy to bypass. Changing the password immediately disconnects everyone so you can reconnect only the devices you trust.
+
+(Optional) Enable a Guest Network for visitors so their devices cannot access your main network or saturate your primary bandwidth.
+
+3. Optimize Wi-Fi Channels
+
+Open Wireless / Wi-Fi Settings in the router admin panel. If Smart Connect (band steering) is enabled, you may need to disable it temporarily to configure 2.4 GHz and 5 GHz separately.
+
+Band
+
+Channel Width
+
+Recommended Channels
+
+Why
+
+2.4 GHz
+
+20 MHz
+
+1, 6, or 11
+
+Only non-overlapping channels; prevents interference from neighboring apartments.
+
+5 GHz
+
+40 MHz or 80 MHz
+
+36–48 or 149–165
+
+Less crowded channels with higher throughput (availability depends on local regulations).
+
+Click Save / Apply and wait 1–2 minutes for the Wi-Fi radios to restart.
+
+4. Fix Ping Spikes & Bufferbloat (Optional)
+
+If your download speed is fine but ping spikes during video calls or gaming when others use the internet:
+
+Look for QoS (Quality of Service), SQM (Smart Queue Management), or Smart Queue in your router settings.
+
+Enable it and enter your actual ISP upload/download speeds (slightly below your maximum speed, e.g., 90–95%) so the router prevents large downloads from hogging the queue.
