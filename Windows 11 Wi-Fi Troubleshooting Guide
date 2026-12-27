@@ -1,0 +1,57 @@
+Windows 11 Wi-Fi Troubleshooting Guide
+
+Use this guide when your Wi-Fi is slow specifically on a Windows PC, or to find your router's gateway IP address.
+
+1. Turn Off Metered Connection
+
+Open Settings > Network & internet > Wi-Fi.
+
+Click on your connected network name.
+
+Ensure Metered connection is toggled Off.
+
+2. Disable Wi-Fi Power Saving
+
+Aggressive power management can throttle your wireless adapter or cause random drops.
+
+Right-click the Start button and select Device Manager.
+
+Expand Network adapters.
+
+Double-click your Wi-Fi adapter (e.g., Intel Wi-Fi, Realtek, or MediaTek).
+
+Open the Power Management tab (if available).
+
+Uncheck Allow the computer to turn off this device to save power and click OK.
+
+3. Reset the Windows Network Stack
+
+If speeds remain stuck or pages stall, reset your local network state:
+
+Press the Windows key, type cmd, right-click Command Prompt, and choose Run as administrator.
+
+Run the following commands one by one:
+
+netsh winsock reset
+netsh int ip reset
+ipconfig /flushdns
+
+Restart your computer for the changes to take effect.
+
+4. Find Your Router Gateway IP
+
+Method A: Settings (GUI)
+
+Go to Settings > Network & internet > Wi-Fi.
+
+Click your connected network name.
+
+Scroll down to Properties and copy the IPv4 default gateway address (commonly 192.168.0.1 or 192.168.1.1).
+
+Method B: Command Prompt
+
+Run:
+
+ipconfig | findstr /i "Default Gateway"
+
+Once you have the IP address, continue to router-optimization.md.
